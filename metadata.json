@@ -1,0 +1,5 @@
+{
+  "name": "Todofy",
+  "description": "A minimal, modern todo application with local authentication and persistence.",
+  "requestFramePermissions": []
+}
